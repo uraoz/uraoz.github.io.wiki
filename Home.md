@@ -6,5 +6,4 @@
 - スマホならデフォルトマイクから音声を拾います
 - PCの場合はブラウザによってはオーディオデバイスを変更できるのでサウンドカードなりにして楽しんでください
 ## 確認済み動作環境
-Google Chrome 78.0.3904.108 ,
-Mozilla Firefox 70.0.1(64bit)
+Google Chrome 78.0.3904.108 ,Mozilla Firefox 70.0.1 ,Microsoft Edge 44.18362.449.0
