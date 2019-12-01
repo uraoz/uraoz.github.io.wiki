@@ -11,3 +11,5 @@ Google Chrome 78.0.3904.108 ,Mozilla Firefox 70.0.1 ,Microsoft Edge 44.18362.449
 ## 進捗ログ
 ![githubの芝](https://i.gyazo.com/0f3b6c78527926134e30743d054ab344.png "siba")
 濃いところはいっぱい書いたところ
+## 感想
+三角関数なんもわからんかった
