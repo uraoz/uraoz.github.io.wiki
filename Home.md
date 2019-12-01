@@ -6,7 +6,7 @@
 - マイクの使用許可てきなsomethingが出るので許可を
     - それが出ないならブラウザのバージョンが古いので他のを使おうね
 - スマホならデフォルトマイクから音声を拾う
-    - PCの場合はブラウザによってはオーディオデバイスを変更できるので[ステレオミキサー](https://freesoft.tvbok.com/win10/general/stereo_mixer.html)なりにして楽しんで
+    - PCの場合はブラウザによってはオーディオデバイスを変更できるので[ステレオミキサー](https://freesoft.tvbok.com/win10/general/stereo_mixer.html)なりにして楽しんで(Chromeなら右上のビデオカメラのマーク->管理)
 ## 動作確認済みのブラウザ
 Google Chrome 78.0.3904.108 ,Mozilla Firefox 70.0.1 ,Microsoft Edge 44.18362.449.0 
 (IEとかいうは遺物はWeb Audio APIに対応していない)
