@@ -1,4 +1,4 @@
-# sound visualizer(仮)
+# Sound Visualizer
 ## 使い方
 - [ここ](https://uraoz.github.io)にアクセス
 - マイクの使用許可てきなsomethingが出るので許可してください
