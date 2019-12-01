@@ -15,3 +15,5 @@ Google Chrome 78.0.3904.108 ,Mozilla Firefox 70.0.1 ,Microsoft Edge 44.18362.449
 濃いところはいっぱい書いたところ(これは罠で、一昨日以外はdiscordのBOT開発のcommit)
 ## 感想
 三角関数なんもわからんかった
+## 解説
+[こちらへ](https://github.com/uraoz/uraoz.github.io/wiki/%E8%A7%A3%E8%AA%AC)
