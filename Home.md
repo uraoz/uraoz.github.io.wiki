@@ -12,6 +12,6 @@ Google Chrome 78.0.3904.108 ,Mozilla Firefox 70.0.1 ,Microsoft Edge 44.18362.449
 (IEとかいう古代兵器はWeb Audio APIに対応していない)
 ## 進捗ログ
 ![githubの芝](https://i.gyazo.com/0f3b6c78527926134e30743d054ab344.png "siba")
-濃いところはいっぱい書いたところ
+濃いところはいっぱい書いたところ(これは罠で、一昨日以外はdiscordのBOT開発のcommit)
 ## 感想
 三角関数なんもわからんかった
