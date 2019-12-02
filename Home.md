@@ -8,7 +8,7 @@
 - スマホならデフォルトマイクから音声を拾う
     - PCの場合はブラウザによってはオーディオデバイスを変更できるので[ステレオミキサー](https://freesoft.tvbok.com/win10/general/stereo_mixer.html)なりにして楽しんで(Chromeなら右上のビデオカメラのマーク=>管理)
 ## 動作確認済みのブラウザ
-Google Chrome 78.0.3904.108 ,Mozilla Firefox 70.0.1 ,Microsoft Edge 44.18362.449.0 Safariは未確認
+Google Chrome 78.0.3904.108 ,Mozilla Firefox 70.0.1 ,Microsoft Edge 44.18362.449.0 Safariは設定いじらないとだめらしい
 (IEとかいうは遺物はWeb Audio APIに対応していない)
 ## 進捗ログ
 ![githubの芝](https://i.gyazo.com/0f3b6c78527926134e30743d054ab344.png "siba")
